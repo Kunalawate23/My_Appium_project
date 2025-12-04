@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd">
+<suite name="MySuite">
+    <test name="El_junto_Android_Test">
+        <classes>
+<!--            <class name="com.TestLayer.LoginTest" />-->
+<!--            <class name="com.TestLayer.ProfileTest" />-->
+<!--            <class name="com.TestLayer.HomeTest"/>-->
+<!--            <class name="com.TestLayer.MessageTest" />-->
+<!--            <class name="com.TestLayer.ClubsTest" />-->
+<!--            <class name="com.TestLayer.SearchTest" />-->
+            <class name="com.TestLayer.LogoutTest"/>
+        </classes>
+    </test>
+</suite>
